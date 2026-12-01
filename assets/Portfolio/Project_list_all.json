@@ -1,0 +1,302 @@
+[
+  
+  {
+    "title": "Automotive - ACT Engine Testing Machine",
+    "description": "Siemens S7-1515 PLC, MTP1500 HMI, S120 Drive, Mitsubishi FX5U PLC, MR Servo",
+    "image": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/blank.png",
+     "media": [
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/blank.png" }
+    ],
+    "link1": "",
+    "details": "Programmed PLC logic and designed HMI interfaces for Automatic, Semi-Automatic, and Manual operation cycles. Prepared technical system documentation and software backups. Loading, Unloading, Both Cycle."
+  },
+
+  {
+    "title": "Furnace - Twin Walking Beam Furnace",
+    "description": "Siemens S7-1515 PLC, TP1200 HMI, G120 Drive",
+    "image": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/NFC_1.png",
+     "media": [
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/NFC_1.png" },
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/NFC_2.png" },
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/NFC_3.png" }
+    ],
+    "link1": "",
+    "details": "Programmed PLC logic and designed HMI interfaces for Automatic, Semi-Automatic, and Manual operation cycles. Prepared technical system documentation and software backups. Loading, Unloading, Both Cycle."
+  },
+
+  {
+    "title": "Glass Fiber Sheets - Sizing Machine",
+    "description": "Schneider M241 PLC, Schneider HMI, ATV340 5 Drives",
+    "image": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Size_1.png",
+     "media": [
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Size_1.png" },
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Size_2.png" },
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Size_3.png" }
+    ],
+    "link1": "",
+    "details": "Developed PLC/HMI programs, synchronized 5 VFD drives for precise speed control, and commissioned the system on-site. "
+  },
+
+  {
+    "title": "Pharmaceuticals - Fermenter System, Hyderabad",
+    "description": "Siemens S7-400 PLC, WinCC 8.0 SCADA, Visual Studio, SSMS (SQL)",
+    "image": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Amogen_1.jpg",
+     "media": [
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Amogen_1.jpg" },
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Amogen_2.jpg" }
+    ],
+    "link1": "",
+    "details": "Developed PLC logic and WinCC SCADA for 50+ vessel upstream/downstream plants. Engineered phase control cycles (PHT, SIP, CIP, temperature control, dosing, transfer lines,etc.) and automated phase reporting via SQL database integration."
+  },
+
+
+  {
+    "title": "Pharmaceuticals - Fermenter System, Pune",
+    "description": "Schneider Modicon M241 PLC, zenon SCADA, Altivar ATV310 Drives ",
+    "image": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/blank.png",
+     "media": [
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/blank.png" },
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/blank.png" }
+    ],
+    "link1": "",
+    "details": "Executed panel testing, Hardware Configuration, I/O mapping, and VFD drive setup for plant operations."
+  },
+
+
+  {
+    "title": "SPM Metallurgy - Metal Skimming Machine",
+    "description": "Siemens S7-1215, TP700 HMI, Festo Servo System",
+    "image": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/HZL_1.png",
+     "media": [
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/HZL_1.png" },
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/HZL_2.png" },
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/HZL_3.png" }
+    ],
+    "link1": "",
+    "details": "Conducted auto-cycle testing, modified PLC programs to address field issues, configured parameter settings for automated sequences, and optimized processes to meet client specifications."
+  },
+
+  {
+    "title": "Heat Treatment / Hardening Thumm HRD Machine",
+    "description": "Siemens S7-1515 PLC, Siemens HMI",
+    "image": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Thumm_1.png",
+     "media": [
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Thumm_1.png" },
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Thumm_2.png" },
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Thumm_3.png" },
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Thumm_4.png" }
+    ],
+    "link1": "",
+    "details": "Upgraded and migrated legacy S7-300 PLC program to S7-1500 (TIA Portal), debugged code errors, updated HMI settings, and re-commissioned the machine."
+  },
+
+
+  {
+    "title": "Automobile - Clutch Brake Testing Machine",
+    "description": "Siemens S7-1200 PLC, WinCC Advanced Runtime, V90 Servo, Zebra Barcode/QR Printer",
+    "image": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Cluch_1.png",
+     "media": [
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Cluch_1.png" },
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Cluch_2.png" },
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Cluch_3.png" }
+    ],
+    "link1": "",
+    "details": "Developed PLC program, WinCC settings, Zebra printer integration for dynamic QR code generation, and machine operational settings."
+  },
+
+
+  {
+    "title": "SPM-Pipeing System Wire Winding Machine",
+    "description": "Siemens S7-1200 PLC, TP700 HMI, V90 Servo Drive, G120 VFD",
+    "image": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Kimplas_2.png",
+     "media": [
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Kimplas_2.png" },
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Kimplas_3.png" }
+    ],
+    "link1": "",
+    "details": "Engineered auto/manual cycle programs, motor/servo synchronization logic, operational settings, and on-site commissioning."
+  },
+
+
+  {
+    "title": "Rubber Plant - Rubber Material Mixer Unit",
+    "description": "Omron PLC CP1E, Siemens S7-1500, WinCC 7.4 SCADA, G120 Drive",
+    "image": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/blank.png",
+     "media": [
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/blank.png" }
+    ],
+    "link1": "",
+    "details": "Resolved cycle start issues by configuring safety/operational interlocks, improved material setpoint accuracy, replaced G120 drive with motor parameter tuning, and attended site fault clearance and commissioning calls."
+  },
+
+
+  
+  {
+    "title": "SPM-LaserCutting Plant Job Interock Check Machine",
+    "description": "Siemens S7-1200 PLC, TP700 HMI's",
+    "image": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Laser_cut_1.png",
+     "media": [
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Laser_cut_1.png" },
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Laser_cut_2.png" }
+    ],
+    "link1": "",
+    "details": "Programmed operational sequences, interlocks, external system communication commands, and completed site commissioning."
+  },
+
+  
+  {
+    "title": "SPM - Utilities - Water Storage & Effluent Treatment",
+    "description": "Mitsubishi FX5U PLC, Mitsubishi HMI",
+    "image": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/ETP_1.png",
+     "media": [
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/ETP_1.png" },
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/ETP_2.png" }
+    ],
+    "link1": "",
+    "details": "Developed control program, system operational settings, safety interlocks, alarms, and status indicators."
+  },
+
+
+  {
+    "title": "Personal Portfolio",
+    "description": "Software Project - Static Website",
+    "image": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/portfolio_img.jpg",
+     "media": [
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/portfolio_img.jpg" }
+    ],
+    "link1": "https://ankush-darade.netlify.app/",
+    "details": "software"
+  },
+
+    
+  {
+    "title": "Wedding Invitation",
+    "description": "Software Project - Static Website",
+    "image": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Wedding_site.png",
+     "media": [
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Wedding_site.png" }
+    ],
+    "link1": "https://chaitali-weds-sagar.netlify.app/",
+    "details": "Wedding Digital Invitation Card"
+  },
+
+  
+  {
+    "title": "Angular Register Page",
+    "description": "Software Project - Dyanamic Angular | JSON",
+    "image": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Angular-crud.png",
+     "media": [
+      { "type": "image", "url": "https://angular-regi-page.vercel.app/" }
+    ],
+    "link1": "",
+    "details": "software Project"
+  },
+  
+  {
+    "title": "Mobile Repair Center",
+    "description": "Software Project - Dyanamic React | JAVA | MySQL",
+    "image": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/mobile-reparing.jpg",
+     "media": [
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/mobile-reparing.jpg" }
+    ],
+    "link1": "https://github.com/programmer-ankush/MobilePhoneReparing",
+    "details": "software"
+  },  
+
+
+  {
+    "title": "React Register Page",
+    "description": "Software Project - Dyanamic React | JAVA | MySQL",
+    "image": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/react-regipage.jpg",
+     "media": [
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/react-regipage.jpg" }
+    ],
+    "link1": "https://github.com/programmer-ankush/GovermentRegistartionForm",
+    "details": "software"
+  },
+
+  {
+    "title": "To Do List",
+    "description": "Software Project - Static Website",
+    "image": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/To-do-list.png",
+     "media": [
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/To-do-list.png" }
+    ],
+    "link1": "https://todo-save.netlify.app/",
+    "details": "software"
+  },
+
+
+  {
+    "title": "OTT Platform ",
+    "description": "Software Project - Static Website",
+    "image": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/ott.png",
+     "media": [
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/ott.png" }
+    ],
+    "link1": "https://ott-platfom.netlify.app/",
+    "details": "software"
+  },
+
+
+  {
+    "title": "Employee List Show ",
+    "description": "Software Project - Static Website",
+    "image": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Employee-list.png",
+     "media": [
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Employee-list.png" }
+    ],
+    "link1": "https://employee-teamlist.netlify.app/",
+    "details": "software"
+  },
+  
+
+  {
+    "title": "Admin Dashboard",
+    "description": "Software Project - Static Webpage",
+    "image": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/admin-dashboard.png",
+     "media": [
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/admin-dashboard.png" }
+    ],
+    "link1": "https://dashbord-task.netlify.app/",
+    "details": "software"
+  },
+
+  {
+    "title": "Degree Project Information",
+    "description": "Software Project - Static Website",
+    "image": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Project-Info.png",
+     "media": [
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Project-Info.png" }
+    ],
+    "link1": "https://blind-deaf-project.netlify.app/",
+    "details": "software"
+  },
+
+
+  {
+    "title": "Advance Blind Deaf Communication System.",
+    "description": "Software & Hardware - Python Based Project",
+    "image": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/blind-deaf.jpg",
+     "media": [
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/blind-deaf.jpg" }
+    ],
+    "link1": "https://github.com/programmer-ankush/Advance-Blind-Deaf-Communication-System",
+    "details": "hardware"
+  },
+
+  {
+    "title": "Blind Deaf Communication System",
+    "description": "Software & Hardware - C Arduino Project",
+    "image": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/blind-deaf-dip.jpg",
+     "media": [
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/blind-deaf-dip.jpg" }
+    ],
+    "link1": "https://github.com/programmer-ankush/Blind-Deaf-Communication-System",
+    "details": "hardware"
+  }
+ 
+  
+
+
+]

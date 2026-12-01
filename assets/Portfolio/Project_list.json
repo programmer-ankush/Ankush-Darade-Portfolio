@@ -1,0 +1,76 @@
+[
+  
+  {
+    "title": "Automotive - ACT Engine Testing Machine",
+    "description": "Siemens S7-1515 PLC, MTP1500 HMI, S120 Drive, Mitsubishi FX5U PLC, MR Servo",
+    "image": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/blank.png",
+     "media": [
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/blank.png" }
+    ],
+    "link1": "",
+    "details": "Programmed PLC logic and designed HMI interfaces for Automatic, Semi-Automatic, and Manual operation cycles. Prepared technical system documentation and software backups. Loading, Unloading, Both Cycle."
+  },
+
+  {
+    "title": "Furnace - Twin Walking Beam Furnace",
+    "description": "Siemens S7-1515 PLC, TP1200 HMI, G120 Drive",
+    "image": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/NFC_1.png",
+     "media": [
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/NFC_1.png" },
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/NFC_2.png" },
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/NFC_3.png" }
+    ],
+    "link1": "",
+    "details": "Programmed PLC logic and designed HMI interfaces for Automatic, Semi-Automatic, and Manual operation cycles. Prepared technical system documentation and software backups. Loading, Unloading, Both Cycle."
+  },
+
+  {
+    "title": "Glass Fiber Sheets - Sizing Machine",
+    "description": "Schneider M241 PLC, Schneider HMI, ATV340 5 Drives",
+    "image": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Size_1.png",
+     "media": [
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Size_1.png" },
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Size_2.png" },
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Size_3.png" }
+    ],
+    "link1": "",
+    "details": "Developed PLC/HMI programs, synchronized 5 VFD drives for precise speed control, and commissioned the system on-site. "
+  },
+
+  {
+    "title": "Pharmaceuticals - Fermenter System, Hyderabad",
+    "description": "Siemens S7-400 PLC, WinCC 8.0 SCADA, Visual Studio, SSMS (SQL)",
+    "image": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Amogen_1.jpg",
+     "media": [
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Amogen_1.jpg" },
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Amogen_2.jpg" }
+    ],
+    "link1": "",
+    "details": "Developed PLC logic and WinCC SCADA for 50+ vessel upstream/downstream plants. Engineered phase control cycles (PHT, SIP, CIP, temperature control, dosing, transfer lines,etc.) and automated phase reporting via SQL database integration."
+  },
+
+ {
+    "title": "SPM-Pipeing System Wire Winding Machine",
+    "description": "Siemens S7-1200 PLC, TP700 HMI, V90 Servo Drive, G120 VFD",
+    "image": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Kimplas_2.png",
+     "media": [
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Kimplas_2.png" },
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Kimplas_3.png" }
+    ],
+    "link1": "",
+    "details": "Engineered auto/manual cycle programs, motor/servo synchronization logic, operational settings, and on-site commissioning."
+  },
+
+  {
+    "title": "Wedding Invitation",
+    "description": "Software Project - Static Website",
+    "image": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Wedding_site.png",
+     "media": [
+      { "type": "image", "url": "https://cdn.jsdelivr.net/gh/programmer-ankush/Protfolio_album@main/Wedding_site.png" }
+    ],
+    "link1": "https://chaitali-weds-sagar.netlify.app/",
+    "details": "Wedding Digital Invitation Card"
+  }
+
+
+]
